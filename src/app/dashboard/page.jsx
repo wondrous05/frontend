@@ -54,7 +54,8 @@ export default function Dashboard() {
     setTimetable([]);
 
     try {
-  const res = await axios.get("https://api-time-1scv.onrender.com/api/v1/student/view", {
+  const res = await axios.get
+  ("`https://api-time-1scv.onrender.com/api/v1/student/view?semester=${semester}&level=${level}&year=${year}&department=${department}`," {
         params: { semester, level, year, department }, // ✅ department now correct
         headers: { Authorization: `Bearer ${token}` },
       });
@@ -120,7 +121,7 @@ export default function Dashboard() {
             <option value="">Select Level</option>
             <option value="ND 1">ND1</option>
             <option value="ND 2">ND2</option>
-            <option value="HND 1 ">HND1</option>
+            <option value="HND 1" >HND1</option>
             <option value="HND 2">HND2</option>
           </select>
 
